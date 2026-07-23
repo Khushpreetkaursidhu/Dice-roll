@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        text-align: center;
+    }
+    .dice{
+     font-size: 100px;  
+     animation-duration: 1s;
+     height: 200px;
+     width: 200px;
+     /* border: 1px solid red; */
+     margin-left: 675px;
+    }
+    #history{
+        font-size: 30px;
+        font-family: serif;
+    }
+    .roll-animation{
+        animation-name:roll;
+    }
+    @keyframes roll {
+        0%{
+            transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+        }
+        100%{
+            transform: rotateX(720deg) rotateY(720deg) rotateZ(720deg);
+            /* transform: rotate(720deg); */
+        }
+    }
+    #btn{
+        background-color: rgb(122, 214, 194);
+        color: rgb(14, 15, 15);
+        height: 60px;
+        width: 120px;
+        font-size: large;
+        border-radius: 25px;
+        /* border-color:; */
+    }
+    li{
+        /* margin-left: 250px; */
+        display: flex;
+        justify-content:center;
+        /* border: 1px solid black; */
+}
+</style>
+<body>
+    <h1>Dice roll game</h1>
+    <div class="dice" id="dice">&#9860</div>
+    <button id="btn">Start Rolling</button>
+    <ul id="history"></ul>
+</body>
+</html>
+<script src="index.js"></script>
